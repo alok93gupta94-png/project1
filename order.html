@@ -1,0 +1,345 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brewora - Order</title>
+    <!-- <link rel="stylesheet" href="order.css"> -->
+     <style>
+        /* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f5f3f1;
+}
+
+/* ================= HEADER ================= */
+header{
+            /* border-bottom: 2px solid #eee2; */
+            height: 100px;
+            display: flex;
+            /* justify-content: space-between; */
+            /* align-items: center; */
+            padding: 0 100px;
+            /* background-color: black; */
+            background-size:cover;
+        }
+        header p{
+            font-family: "Italianno", cursive;
+            font-weight: 500;
+            font-style: normal;
+            font-size: 80px;
+            color: white;
+            margin-top: 0px;
+            margin-left: 30px;
+
+        
+        }
+
+/* ================= BANNER ================= */
+.banner {
+    height: 500px;
+    background-image: url('https://images.unsplash.com/photo-1763577589279-427ce7d1a621?q=80&w=2070');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    margin-top: -130px ;
+}
+
+.banner .content {
+    color: white;
+    margin-left: 10%;
+    align-items: center;
+    justify-content: center;
+    margin-left: 550px;
+}
+
+.banner .content h1 {
+    font-size: 65px;
+    margin-bottom: 10px;
+}
+
+.cc {
+    margin-left: -120px;
+    margin-top: 10px;
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* ================= ORDER SECTION ================= */
+.container {
+    width: 80%;
+    margin: auto;
+    padding: 60px 0;
+    
+}
+
+.order-card {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    margin-bottom: 60px;
+}
+
+/* LOGO BOX */
+.logo {
+    width: 250px;
+    height: 250px;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* ZOMATO LOGO */
+.zomato {
+    background-color: #d62828;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/7/75/Zomato_logo.png');
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* SWIGGY LOGO */
+.swiggy {
+    background-color: #f38919;
+    background-image: url('https://upload.wikimedia.org/wikipedia/commons/1/13/Swiggy_logo.png');
+    background-size: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* REMOVE TEXT INSIDE LOGO */
+.logo h1 {
+    display: none;
+}
+
+/* ORDER CONTENT */
+.order-content h2 {
+    font-size: 28px;
+    color: #5a2a2a;
+    margin-bottom: 10px;
+}
+
+.order-content p {
+    color: #444;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.order-content a {
+    text-decoration: none;
+    color: #5a2a2a;
+    font-weight: bold;
+    padding-bottom: 3px;
+    transition: 0.3s;
+}
+
+.order-content a:hover {
+    color: #000;
+    border-color: #000;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    margin-top: 50px;
+    background: #0b0b0b;
+    color: #ffffff87;
+    padding: 60px 20px 30px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    text-align: center;
+}
+
+.footer-box h3 {
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.footer-box ul {
+    list-style: none;
+}
+
+.footer-box ul li {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.footer-box ul li i {
+    margin-right: 10px;
+}
+
+.footer-box p {
+    font-size: 15px;
+    line-height: 1.7;
+}
+
+/* SOCIAL ICONS */
+.social-icons {
+    margin-top: 25px;
+}
+
+.social-icons a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    margin: 0 6px;
+    background: #ffffff87;
+    color: #1f2630;
+    border-radius: 50%;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    background: #ffbe33;
+    color: #fff;
+}
+
+.footer-bottom {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 14px;
+    color: #dddddd87;
+}
+
+.footer-bottom p {
+    margin: 8px 0;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 900px) {
+    .order-card {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .banner .content h1 {
+        font-size: 40px;
+    }
+}
+     </style>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+
+    <!-- Icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+    <p>Brewora</p>
+</header>
+
+<!-- ================= BANNER ================= -->
+<div class="banner">
+    <div class="content">
+        <h1>Order Online</h1>
+        <span class="cc">
+            Get freshly brewed coffee, delicious snacks and sweet treats delivered to your homes.
+        </span>
+    </div>
+</div>
+
+<!-- ================= ORDER SECTION ================= -->
+<section class="order-section">
+    <div class="container">
+
+        <!-- ZOMATO -->
+        <div class="order-card">
+            <div class="logo zomato"></div>
+
+            <div class="order-content">
+                <h2>Zomato</h2>
+                <p>Start your order via the zomato app or website.</p>
+                <a href="#">Order online ➤</a>
+            </div>
+        </div>
+
+        <!-- SWIGGY -->
+        <div class="order-card">
+            <div class="logo swiggy"></div>
+
+            <div class="order-content">
+                <h2>Swiggy</h2>
+                <p>Start your order via the swiggy app or website.</p>
+                <a href="#">Order online ➤</a>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Contact -->
+    <div class="footer-box">
+      <h3>Contact Us</h3>
+      <ul>
+        <li><i class="fa-solid fa-location-dot"></i> Location</li>
+        <li><i class="fa-solid fa-phone"></i> Call +01 1234567890</li>
+        <li><i class="fa-solid fa-envelope"></i> Brewora@gmail.com</li>
+      </ul>
+    </div>
+
+    <!-- Brand -->
+    <div class="footer-box center">
+      <h3 class="logo-text">Brewora</h3>
+      <p>
+        Impulse Coffees delivers high-quality coffee, that is Made In India, ethical and sustainable. We guarantee 100% coffee, 0% nonsense.
+      </p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+      </div>
+    </div>
+
+    <!-- Timing -->
+    <div class="footer-box">
+      <h3>Opening Hours</h3>
+      <p>Everyday</p>
+      <p>10:00 AM - 10:00 PM</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 All Rights Reserved By Brewora</p>
+  </div>
+</footer>
+
+</body>
+</html>

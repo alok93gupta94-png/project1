@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant</title>
+    <!-- <link rel="stylesheet" href="restaurant.css"> -->
+     <style>
+
+
+body{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+        }
+header{
+            border-bottom: 2px solid #eee2;
+            height: 70px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 100px;
+        }
+        header p{
+            font-family: "Italianno", cursive;
+            font-weight: 500;
+            font-style: normal;
+            font-size: 80px;
+            color: #fcfbfb;
+            margin-top: 100px;
+            margin-left: 30px;
+
+        
+        }
+       
+        
+        header button{
+            padding: 10px 20px;
+            background-color: rgba(245, 245, 245, 0.559);;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            color: black;
+            margin-right: 150px;
+        }
+        header button:hover{
+            background-color: rgba(245, 245, 245, 0.713);;
+        }
+        .banner{
+            width: auto;
+            height: 100vh;
+            background-image: url('https://images.unsplash.com/photo-1763577589279-427ce7d1a621?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+            background-size: cover;
+            background-position: center;
+            margin-top: -100px ;
+        }
+        .banner .content{
+            /* text-align: center; */
+            color: white;
+            position: relative;
+            top: 45%;
+            left: 10%;
+            transform: translateY(-50%);
+        }
+        .banner .content h1{
+            font-size: 70px;
+            margin: 0;
+            font-family: "Italianno", cursive;
+            font-weight: 400;
+            font-style: normal;
+        }
+        .banner .content p{
+            font-size: 18px;
+            /* font-style: ; */
+            margin: 10px 0;
+            font-weight: lighter;
+            
+  font-family: "Slabo 27px", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+        
+        .banner .content button{
+            padding: 10px 20px;
+            color: black;
+            background-color: rgba(245, 245, 245, 0.559);
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 20px;
+        }
+        .banner .content button:hover{
+            background-color: #fbfafaad
+        }
+        .content p {
+            max-width: 500px;
+            font-size: 18px;
+        }
+        .cc{
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 24px;
+            color: #000;
+            font-weight: 500;
+        }
+        
+        .menu{
+            padding: 50px;
+            text-align: center;
+            font-size: 30px;
+            font-family: cursive;
+            font-weight: lighter;
+            
+        }    
+        .menu ul li a{
+            text-decoration: none;
+            color: black;
+            padding: 5px 10px;
+        }
+        
+        .menu ul li a:hover{
+            color: white;
+            background-color: black;
+            padding: 5px 10px;
+            border-radius: 30px;
+            width: 100px;
+            height: auto;
+        }
+        .menu ul li{
+            text-align: center;
+            position: relative;
+            left: 450px;
+            
+        }
+        .prices{
+
+            /* background-color: #212532; */
+            width: 100%;
+            height: 140vh;
+            padding: 50px 0;
+            
+        }
+        .flex-container {
+            width: 1500px;
+            height: 400px;
+            display: flex; 
+            flex-direction: row; 
+            flex-wrap: wrap; 
+            /* border: 2px solid black;  */
+            position: relative; 
+            left: 100px; 
+        }
+.box{
+    width: 400px;
+    height: 500px; 
+    /* border: 2px solid black; */
+    margin: 10px; 
+    margin-left: 70px; 
+    /* display: flex;  */
+    border-radius: 10px;
+    /* flex-direction: row; */
+    
+}
+.box img{
+    margin-top: 40px;
+    margin-left: 50px;
+}
+.box div:nth-child(1){
+    /* border: 2px solid red; */
+    width: 400px;
+    height: 250px;
+    background-color: rgb(199, 201, 202);
+    border-radius: 10px;
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 0px;
+    /* margin-top: 3px; */
+    /* margin-left: -5px; */
+}
+.bg{
+    background-image: url(https://images.unsplash.com/photo-1593524839023-1e9f91c32cc1?w=900&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzF8fERhcmslMjBSb2FzdCUyMENvZmZlZXxlbnwwfHwwfHx8MA%3D%3D);
+    background-size: cover;
+}
+.bg1{
+    background-image: url(https://www.coffeebean.com.my/media/wysiwyg/cafe-detail.jpg);
+    background-size: cover;
+}
+.bg2{
+    background-image: url(https://images.unsplash.com/photo-1678174472163-543b1704eb24?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+}
+.bg3{
+    background-image: url(https://images.unsplash.com/photo-1646535179522-637d4162cb48?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+}
+.bg4{
+    background-image: url(https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=2237&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+}
+.bg5{
+    background-image: url(https://images.unsplash.com/photo-1611497458787-f4710b375231?q=80&w=2069&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-size: cover;
+}
+.text{
+    color: black;
+    margin-left: 20px;
+    font-size: 25px;
+    margin-top: 20px;
+    font-weight: bolder;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.text1{
+    color: black;
+    margin-left: 20px;
+    font-size: 15px;
+    margin-top: 10px;
+    font-weight: lighter;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.price{
+    color: rgba(0, 0, 0, 0.582);
+}
+.gap{
+    display: flex;
+    justify-content: space-between;
+    margin: 20px;
+    margin-top: 50px
+}
+.btn:hover{
+    background-color:rgba(75, 72, 72, 0.767);
+    color: #000;
+}
+
+ .btn{
+    padding: 10px 20px;
+    color: rgb(251, 249, 249);
+    background-color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+    margin: 50px 0 0 700px;
+    align-items: center;
+    
+}
+
+.armoury{
+    background-color: #000;
+}
+.container1 {
+    width: 85%;
+    margin: auto;
+    padding: 60px 0;
+}
+
+/* Heading */
+h1 {
+    font-size: 42px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.line {
+    width: 5px;
+    height: 40px;
+    background: #c47a3a;
+}
+
+.subtitle {
+    margin-top: 10px;
+    font-size: 18px;
+    color: #555;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    margin-top: 50px;
+}
+
+/* Card */
+.card11 {
+    text-align: center;
+    padding: 20px;
+    position: relative;
+}
+
+/* Vertical divider (except last) */
+.card11:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    right: -20px;
+    top: 20%;
+    height: 60%;
+    width: 2px;
+    background: #e0c3a5;
+}
+
+.card11 img {
+    width: 80px;
+    margin-bottom: 15px;
+}
+
+.card11 h3 {
+    color: #c47a3a;
+    margin-bottom: 10px;
+}
+
+.card11 p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .card11::after {
+        display: none;
+    }
+}
+
+@media (max-width: 500px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}
+.t{
+    /* margin-top: -300px; */
+    position: relative;
+    top: -500px;
+    left: 800px;
+    font-size: 36px;
+    font-family: "Italianno", cursive;
+    font-weight: 400;
+    font-style: normal;
+    margin-top: 20px;
+    color: white ;
+}
+.tt{
+    position: relative;
+    top: -480px;
+    left: 800px;
+    width: 400px;
+    font-size: 16px;
+    font-weight: lighter;
+    line-height: 1.5;
+    color: white;
+}
+.btn1{
+    position: relative;
+    top: -450px;
+    left: 800px;
+    padding: 10px 20px;
+    color: white;
+    background-color: #F28C28;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+
+
+.contact div:nth-child(1){
+    font-size: 50px;
+    margin-left: 100px;
+    font-family: "Italianno", cursive;
+  font-weight: 400;
+  font-style: normal;
+    color: black;
+    /* text-align: center; */
+    margin-top: 50px;
+    margin-left: 200px;
+}
+.form-container {
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 5px;
+    width: 500px;
+    /* max-width: 400px; */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    align-items: center;
+    margin-left: 00px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+.form-group1 select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 500px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box; /* Ensures padding doesn't affect width */
+}
+.form-group ::placeholder {
+    color: black;
+}
+input[type="date"]:focus {
+    color: #000;
+}
+
+.btn2{
+    width: 100%;
+    padding: 10px;
+    background-color: #000;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+  .btn2:hover {
+    background-color: #333;
+}
+section{
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 5em;
+color: white;
+/* height: 700px; */
+}
+.review{
+    width: auto;
+    height: 200px;
+    /* background-color: #212532; */
+    border-radius: 10px;
+    padding: 20px;
+    
+}
+.review div:nth-child(1){
+    font-size: 50px;
+    font-weight: bolder;
+    margin: 100px;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    /* position: relative;
+    left: 200px; */
+    font-family: "Dancing Script", cursive;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+    text-align: center;
+}
+.carousel {
+                    margin: 100px auto;
+                    
+                    /* border: 5px solid red;*/
+                    display: flex;
+                    overflow-x: auto;
+                }
+        .carousel::-webkit-scrollbar
+               {
+                display: none;
+               }
+            .card {
+                flex: 0 0 5em;
+                /* height: 5em; */
+                padding: 1em;
+                /* background: cornflowerblue; */
+                font-size: 3rem;
+                border-radius: .2em;
+                text-align: center;
+                align-content: center;
+                font-style: oblique;
+                
+              }
+              .group {
+                    display: flex;
+                    gap: 1em;
+                    animation: spin 10s linear infinite;
+                    padding-left: 1.5em;
+                }
+                @keyframes spin {
+                    0% {
+                        transform: translateX(0);
+                    }
+                    100% {
+                        transform: translateX(-100%);
+                    }
+                }
+
+
+
+.client{
+
+    
+    background-color:#d97706 10px;
+    border-radius: 50%;
+    /* padding: 20px; */
+}
+
+
+
+
+.footer {
+    margin-top: 50px;
+  background: #0b0b0b;
+  color: #ffffff87;
+  padding: 60px 20px 30px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+  text-align: center;
+}
+
+.footer-box h3 {
+  font-family: "Pacifico", cursive;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.footer-box ul {
+  list-style: none;
+}
+
+.footer-box ul li {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.footer-box ul li i {
+  margin-right: 10px;
+}
+
+.footer-box p {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.logo {
+  font-size: 36px;
+}
+
+.social-icons {
+  margin-top: 25px;
+}
+
+.social-icons a {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  margin: 0 6px;
+  background: #ffffff87;
+  color: #1f2630;
+  border-radius: 50%;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+.social-icons a:hover {
+  background: #ffbe33;
+  color: #ffffff;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  text-align: center;
+  font-size: 14px;
+  color: #dddddd87;
+}
+
+.footer-bottom p {
+  margin: 8px 0;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+     </style>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Italianno&display=swap" rel="stylesheet">
+<link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+</head>
+<body>
+    <header>
+        <p>Brewora</p>
+        <div style="display: flex; align-items: center; gap: 20px; z-index: 2;">
+
+          
+          <a href="order.html"><button style="margin-right: 0;">Order Online</button></a>
+        </div>
+
+    </header>
+    <div class="banner">
+        <div class="content">
+            <h1>Our Coffee</h1>
+            <span class="cc">Start Your Day with Perfect Brew ☕️</span>
+            
+            <p>Our iconic Signature Blends are slow roasted for the perfect balance of rich flavour and smooth taste. We guarantee you the freshest taste and finest ingredients, every time. Check out our full range of drinks, snacks and meals and discover your favourites.</p>
+            <button>Try Now</button>
+        </div>
+
+    </div>
+     
+    <div class="carousel">
+        <div class="group">
+            <div class="card">Lattes</div>
+            <div class="card">Espresso</div>
+            <div class="card">Cappuccino</div>
+            <div class="card">Americano</div>
+            <div class="card">Mocha</div>
+            <div class="card">Cortado</div>
+            <div class="card">Cold Brew</div>
+            <div class="card">Cortado</div>
+        </div>
+        <div aria-hidden="" class="group">
+            <div class="card">Lattes</div>
+            <div class="card">Espresso</div>
+            <div class="card">Cappuccino</div>
+            <div class="card">Americano</div>
+            <div class="card">Mocha</div>
+            <div class="card">Cortado</div>
+            <div class="card">Cold Brew</div>
+            <div class="card">Cortado</div>
+        </div>
+    </div>
+
+     
+   
+    <div class="menu">
+        <h2>Our Menu</h2>
+        
+        
+    </div>  
+    <div class="prices">
+        <div class="flex-container">
+        <div class="box">
+            <div class="bg">
+            
+            </div>
+            <p class="text">Dark Roast Coffee</p>
+            <p class="text1">Strong & bold flavor</p>
+            <div class="gap">
+            <p class="price">10$</p>
+            </div>
+        </div>
+        <div class="box">
+            <div class="bg1">
+            
+            </div>
+            <p class="text">Vanilla Blend Coffee</p>
+            <p class="text1">Smooth & sweet taste</p>
+            <div class="gap">
+            <p class="price">10$</p>
+            </div>
+            
+        </div>
+        <div class="box">
+            <div class="bg2">
+            
+            </div>
+            <p class="text">Cold Brew Bottle</p>
+            <p class="text1">Ready-to-drink coffee</p>
+            <div class="gap">
+            <p class="price">10$</p>
+            
+            </div>
+        </div>
+        <div class="box">
+            <div class="bg3">
+            
+            </div>
+            <p class="text">Coffee Starter Kit</p>
+            <p class="text1">Mug + coffee combo</p>
+            <div class="gap">
+            <p class="price">10$</p>
+            
+            </div>
+        </div>
+        
+        <div class="box">
+            <div class="bg4">
+            
+            </div>
+            <p class="text">Latte</p>
+            <p class="text1">smooth, velvety mouthfeel </p>
+            <div class="gap">
+            <p class="price">10$</p>
+            
+            </div>
+        </div>
+        <div class="box">
+            <div class="bg5">
+            
+            </div>
+            <p class="text">Dalgona Coffee</p>
+            <p class="text1">foam on top of the milk.</p>
+            <div class="gap">
+            <p class="price">10$</p>
+            
+            </div>
+        </div>
+
+        <button class="btn">View More </button>
+    </div> 
+    </div>
+    <section class="armoury">
+    <div class="container1">
+        <h1><span class="line"></span> Our “Royal” Armoury</h1>
+        <p class="subtitle">We work with four primary brewing tools</p>
+
+        <div class="grid">
+            <div class="card11">
+                <img src="aeropress.png" alt="">
+                <h3>Aeropress</h3>
+                <p>Delicious coffee filtered through a paper filter of the Piston Style brewer, directly into your cup. A rather versatile choice for the on-the-go grabber.</p>
+            </div>
+
+            <div class="card11">
+                <img src="frenchpress.png" alt="">
+                <h3>French Press</h3>
+                <p>A rich, delicious taste brought about by the use of a <i>metal piston</i>, preserving and inculcating the oils from the ground beans straight into the coffee!</p>
+            </div>
+
+            <div class="card11">
+                <img src="pourover.png" alt="">
+                <h3>Pour Over</h3>
+                <p>The pour over press involves hand-pouring hot water through ground beans into a filter. A drink and a show!</p>
+            </div>
+
+            <div class="card11">
+                <img src="siphon.png" alt="">
+                <h3>Siphon</h3>
+                <p>When science meets the art of coffee brewing! A clean, bright cup brewed employing vacuum and gravity.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <div class="contact">
+        <div>Book a Table</div>
+    </div>
+     <section>  
+    <div class="form-container">
+    <form action="#" method="POST">
+        <div class="form-group">
+            <label for="name"></label>
+            <input type="text" id="name" name="name" required placeholder="Name">
+        </div>
+        <div class="form-group">
+            <label for="phone"></label>
+            <input type="tel" id="phone" name="phone" placeholder="Phone">
+        </div>
+        <div class="form-group">
+            <label for="email"></label>
+            <input type="email" id="email" name="email" required placeholder="Email">
+        </div>
+        <div class="form-group">
+            <label for="message"></label>
+            <textarea id="message" name="message" rows="4" placeholder="Message"></textarea>
+        </div>
+        <div class="form-group1">
+            <select id="persons" name="persons" required>
+                <option value="" disabled selected>How many persons?</option>
+                <option value="1">1 person</option>
+                <option value="2">2 persons</option>
+                <option value="3+">3+ persons</option>
+            </select>
+        </div>
+        <div class="form-group">
+                <input type="date" id="date" name="date" placeholder="dd/mm/yyyy" required>
+        </div>
+        <button type="submit" class="btn2">Send</button>
+    </form>
+</div>
+<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d52899662.37616878!2d-161.61514695908468!3d35.97780210591206!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x54eab584e432360b%3A0x1c3bb99243deb742!2sUnited%20States!5e0!3m2!1sen!2sin!4v1770568241278!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+</section> 
+
+
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Contact Us -->
+    <div class="footer-box">
+      <h3>Contact Us</h3>
+      <ul>
+        <li><i class="fa-solid fa-location-dot"></i> Location</li>
+        <li><i class="fa-solid fa-phone"></i> Call +01 1234567890</li>
+        <li><i class="fa-solid fa-envelope"></i> Brewora@gmail.com</li>
+      </ul>
+    </div>
+
+    <!-- Feane -->
+    <div class="footer-box center">
+      <h3 class="logo">Brewora</h3>
+      <p>
+         Impulse Coffees delivers high-quality coffee, that is Made In India, ethical and sustainable. We guarantee 100% coffee, 0% nonsense.
+      </p>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+        <a href="#"><i class="fab fa-pinterest-p"></i></a>
+      </div>
+    </div>
+
+    <!-- Opening Hours -->
+    <div class="footer-box">
+      <h3>Opening Hours</h3>
+      <p>Everyday</p>
+      <p>10.00 Am -10.00 Pm</p>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 All Rights Reserved By Brewora</p>
+  </div>
+</footer>
+
+
+
+
+</body>
+</html>
